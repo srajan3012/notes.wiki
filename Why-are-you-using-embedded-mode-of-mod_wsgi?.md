@@ -1,3 +1,5 @@
+http://blog.dscpl.com.au/2012/10/why-are-you-using-embedded-mode-of.html
+
 <div class="post hentry uncustomized-post-template" itemprop="blogPost" itemscope="itemscope" itemtype="http://schema.org/BlogPosting">
 <meta content="2363643920942057324" itemprop="blogId">
 <meta content="6192669448750283967" itemprop="postId">
